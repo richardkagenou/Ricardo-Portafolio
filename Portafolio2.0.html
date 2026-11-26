@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricardo Portafolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Video pa q se vea bonito -->
+    <video autoplay muted loop id="bg-video">
+        <source src="background\WhatsApp Video 2026-11-01 at 12.31.22 PM.mp4" type="video/mp4">
+    </video>
+    <div class="video-overlay"></div>
+
+    <!-- BARRA inecesaria pero hay esta -->
+    <header class="navbar">
+        <div class="nav-logo">Mi proyecto</div>
+        <nav class="nav-links">
+            <a href="#sobre-mi">Saber más de mí</a>
+            <a href="#contacto">Contacto</a>
+            <a href="#seguir">Seguir</a>
+        </nav>
+    </header>
+
+    <div class="main-container">
+
+        <!-- 1 quin soy -->
+        <section class="section" id="inicio">
+            <span class="badge">Presentación</span>
+            
+            <img src="background\WhatsApp Image 2026-11-01 at 12.31.22 PM.jpeg" alt="Foto de perfil" class="profile-img">
+
+            <h1>HOLA!!</h1>
+            <p>Me presento, mi nombre es Ricardo Calderon, tengo 18 años, estudio en el Instituto Tecnologico Sudamericano y estoy cursando el primer ciclo de la carrera de Desarrollo de Software.</p>
+            <a href="#sobre-mi" class="btn">Saber más</a>
+        </section>
+
+        <!-- Nier Automata god 2-->
+        <section class="section" id="sobre-mi">
+            <h2>Cosas que me gustan</h2>
+            <p>Estas son las cosas que más me gustan:</p>
+            <div class="grid-features">
+                <div class="feature-card">
+                    <img src="background\0x1900-000000-80-0-0.jpg" alt="La música" class="card-img">
+                    <h3>La música</h3>
+                    <p>Me gusta mucho la música, no puedo trabajar ni concentrarme sin ella, mis artistas favoritos son AVICCI y MONACA.</p>
+                </div>
+                <div class="feature-card">
+                    <img src="background\capsule_616x353.jpg" alt="Los videojuegos" class="card-img">
+                    <h3>Los videojuegos</h3>
+                    <p>Disfruto pasar el tiempo libre explorando mundos virtuales de la ps4 y pc me apasiona mucho el videojuego de Nier Automata siendo mi juego favorito.</p>
+                </div>
+                <div class="feature-card">
+                    <img src="background\smalksmkla.jpg" alt="Armar computadoras" class="card-img">
+                    <h3>Armar computadoras</h3>
+                    <p>Me apasiona el hardware y ensamblar equipos desde cero se bastante de componentes y como ensamblarlos correctamente.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- No se que mas poner -->
+        <section class="section">
+            <h2>¿Porque elegi la carrera de Desarrollo de Software?</h2>
+            <p>Elegi esta carrera porque me gusta aprender cosas nuevas, y se que con esto podre desenvolverme muy bien a futuro:</p>
+            <p>Mis Metas:</p>
+            <div class="grid-features">
+                <div class="feature-card">
+                    <h3>Meta 1</h3>
+                    <p>Aprender las bases sólidas de programación para aplicarlas en el ambito profesional y asi ampliar mis oportunidades a futuro.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Meta 2</h3>
+                    <p>Crear mis propios proyectos web y videojuegos con todos los conocimientos adquiridos en la carrera de Desarrollo de Software.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Siganme -->
+        <section class="section" id="contacto">
+            <span class="badge">ARIGATO</span>
+            <h1>¡Muchas Gracias!</h1>
+            <p>Cualquier duda este es mi correo:</p>
+            <div class="feature-card" style="max-width: 350px;">
+                <h3 style="color: #a855f7;">richardkagenou@gmail.com</h3>
+                <p style="font-size: 0.85rem; margin-bottom: 0;">Con gusto te atendere.</p>
+            </div>
+        </section>
+
+        <!-- 5 ending -->
+        <section class="section" id="seguir">
+            <span class="badge">Redes Sociales</span>
+            <h1>¡Sígueme!</h1>
+            <p>Me encontraras en Instagram como:</p>
+            <div class="feature-card" style="max-width: 420px; text-align: center;">
+                
+                <!--foto y el QR -->
+                <div class="social-flex">
+                    <div class="profile-box">
+                        <img src="background\WhatsApp Image 2026-11-01 at 1.00.45 PM.jpeg" alt="Foto de Redes" class="small-avatar">
+                        <p style="font-size: 0.8rem; margin: 0; color: var(--text-muted);">Perfil</p>
+                    </div>
+
+                    <!-- QR pa ser famoso -->
+                    <div class="qr-box" onclick="toggleQR(this)">
+                        <img src="background\WhatsApp Image 2026-11-01 at 1.03.11 PM.jpeg" alt="Código QR" class="qr-img" id="myQR">
+                        <p style="font-size: 0.75rem; margin: 0; color: #a855f7;">¡Toca para ampliar!</p>
+                    </div>
+                </div>
+
+                <h3 style="margin-top: 15px;">richard_kagenou</h3>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- no se como arreglar el qr -->
+    <script>
+        function toggleQR(element) {
+            element.classList.toggle('expanded');
+        }
+    </script>
+</body>
+</html>
